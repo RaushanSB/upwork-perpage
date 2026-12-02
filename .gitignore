@@ -1,0 +1,13 @@
+output/
+logs/
+.browser-profile/
+.browser-profile-threadB/
+__pycache__/
+*.pyc
+
+# local test fixtures
+_test/
+Output_to_gemini(7)/
+.venv/
+z_automate_full/
+upwork-scraper(copy)/

@@ -1,0 +1,6 @@
+playwright>=1.49
+playwright-stealth>=2.0
+beautifulsoup4>=4.12
+html2text>=2024.2.26
+flask>=3.0
+certifi>=2024.0.0
